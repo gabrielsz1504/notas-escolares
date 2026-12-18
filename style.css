@@ -1,0 +1,15 @@
+#geral,
+#topo {
+    text-align: center;
+    margin: auto;
+}
+
+#topo {
+    max-width: 500px;
+    border: solid rgb(173, 173, 173) 1px;
+    min-height: 500px;
+}
+
+.distant {
+    margin: 10px;
+}
